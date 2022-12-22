@@ -1,128 +1,66 @@
 $schema: Dialog
 
 对话:
-  标题: 对话场景介绍
-  
+  标题: 内网穿透案例分享
   大纲列表:
-    - 标题: 对话支持markdown
+
+    - 标题: 1. 自上而下学习法
       等级: 1
-    - 标题: 展示图片
+    - 标题: 2. 新的在线编程环境
       等级: 1
-    - 标题: 展示引用
-      等级: 1
-    - 标题: 嵌入资源
-      等级: 1
-      
   人物列表:
-    - 姓名: 毛毛  
-      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
-                
-    - 姓名: 大乾  
-      方向: right   
-      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
-                 
-                  
+    - 姓名: 吴枫 #123
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
   内容:
-    
-    - 大纲:
-        标题: 对话支持markdown
-        等级: 1
-  
-    - 发言:
-        谁: 毛毛
-        说:
-        - 这个一个对话的示例
-        - 支持全量的 markdown 语法
-        - |
-          **加粗**，你看——**我这句话加粗了**
-        - |
-          *斜体*，你看——*我歪了*
-        - |
-          [链接：点击我](https://forchange.cn/)，可以跳到风变科技的官网
-        - |
-          ```python
-          print("hello , 课灵！")
-          ```
-        - 也可以是很多代码！
-        - |
-          ```python
-          print('''
-          The Zen of Python, by Tim Peters
+  - 大纲:
+      标题: 1. 自上而下学习法
+      等级: 2
+  - 发言:
+      谁: 吴枫
+      说:
+       - 如果你参与过我们的学习，应该会了解风变编程的教学方式。
+  - 图片:
+        地址: https://res.pandateacher.com/HRFWMI6Z1670678239323.png
 
-          Beautiful is better than ugly.
-          Explicit is better than implicit.
-          Simple is better than complex.
-          Complex is better than complicated.
-          Flat is better than nested.
-          Sparse is better than dense.
-          Readability counts.
-          Special cases aren't special enough to break the rules.
-          Although practicality beats purity.
-          Errors should never pass silently.
-          Unless explicitly silenced.
-          In the face of ambiguity, refuse the temptation to guess.
-          There should be one-- and preferably only one --obvious way to do it.
-          Although that way may not be obvious at first unless you're Dutch.
-          Now is better than never.
-          Although never is often better than *right* now.
-          If the implementation is hard to explain, it's a bad idea.
-          If the implementation is easy to explain, it may be a good idea.
-          Namespaces are one honking great idea -- let's do more of those!
-          ''')
-          ```
+  - 发言:
+      谁: 吴枫
+      说:
+       - 过去的教学从**基础的知识点**开始，我们可以把它称为【自下而上】的学习方式。
+       - 你需要通过积累知识，打牢基础，直到你可以将所有的知识融会贯通，再开始接触**项目实操**。
+       - 而今天，我们要尝试【自上而下】的学习方式，它的特征在于，所有的学习都由【实战驱动】。
+  - 图片:
+        地址: https://res.pandateacher.com/COG4WOOE1671091233313.png
+  - 发言:
+      谁: 吴枫
+      说:
+       - 或许你会觉得，直接跑代码实战可能太早了点。
+       - 但【实战】才是最能让你快速得到成长的方式。
+       - 就好像在职场上，老板也会选择让你在项目里**边做边学**。
 
-    - 大纲:
-        标题: 展示图片
-        等级: 1
-          
-    - 发言:
-        谁: 毛毛
-        说:
-        - 也可以在对话中展示图片
-    - 图片:
-        地址: https://res.pandateacher.com/cfxy-19-2019626204216.png
-        
-    - 大纲:
-        标题: 展示引用
-        等级: 1
+  - 发言:
+      谁: 吴枫
+      说:
+       - 在这里，如果听到一些不懂的概念时，不用太担心，我会在后面分享的内容中不断渗透。
+       - 今天的任务是：把一个封装好的代码，成功地在电脑上运行起来。
+       - 相信你在运行这些代码后，可以通过代码运行的体感，更清楚代码**能做什么、不能做什么**。
+       - 当你站在全局视角，来理解整个**代码运行的过程**，你对Python和程序的理解将会上升一个新的台阶。
+  - 图片:
+        地址: https://res.pandateacher.com/AI3TM5ZM1670678268424.jpg
+  - 发言:
+      谁: 吴枫
+      说:
+       - 而这些，都恰恰是你在【基础语法知识】中无法学到的。
+       - 说到这里，我们为你准备了**在线的编程环境**。
+ 
+  - 大纲:
+      标题: 2. 新的在线编程环境
+      等级: 2
 
-    - 引用:
-        文本: 优秀的公司，从时代的身上寻找机会，顺应时代潮流，创造社会价值获得收益。而伟大的公司，它会从时代的身上寻找问题，解决掉这些问题，它带给时代一些全新的变革。
-        出处: 刘克亮
-        
-    - 发言:
-        谁: 毛毛
-        说:
-        - 👆引用一句经典
-        - 再播放一段视频⏯
-        
-    - 大纲:
-        标题: 嵌入资源
-        等级: 1
-        
-    - 内嵌:
-        链接: https://player.bilibili.com/player.html?aid=842447938&bvid=BV1g54y1C7qf&cid=243781191&page=1
-          #内嵌语法可以插入各种图片、视频、表格、文章、实操工具、石墨在线编辑文档等
-    - 发言:
-        谁: 毛毛
-        说:
-        - 我还可以嵌入一个网站
-        - 比如，我们现在嵌入一个在线表格工具网站（维格表）
-        - 你可以实际操作，改变它，就像操作 Excel 表格一样，很方便。
-    - 内嵌:
-        链接: https://vika.cn/share/shrRkApWqbCaJdtfygQS0
-    - 发言:
-        谁: 大乾
-        说:
-        - 有了这个功能，我们是不是就可以边对话，边教别人操作一些网站，或者使用一些工具？
-    - 发言:
-        谁: 毛毛
-        说:
-        - Bingo🎉
-        - 这样，我们可以实现沉浸式教学了！
-        
-    - 完课:    #统计完课率
-    - 结束:    #整个完课的endding语法
-    
-        
-
+  - 图片:
+        地址: https://res.pandateacher.com/3B51MEIR1670678310466.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 它会帮你避免新手学习中经常遇到的一些坑，例如【编程环境的安装】。
+        - 那这个新的在线编程环境是什么呢？后面我们会具体介绍。
+        - 到这里，你已经对**学习方式**与**编程环境**有了大致的了解。
