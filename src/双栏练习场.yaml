@@ -1,104 +1,200 @@
 $schema: Dialog
 
 对话:
-  标题: 答题
-     
-  人物列表:
-    - 姓名: 毛毛 
-      地址: https://static.cleword.cn/uploads/e9937b29/7lF_laun5RonFfosfZH6K.png
-             
-    - 姓名: 大乾
-      方向: right
-      地址: https://static.cleword.cn/images/51wCWhPxfG3HN0vqnQ1Lz.png
-               
+  标题: 内网穿透案例分享
   
-  内容:
-    
-    - 发言:
-        谁: 毛毛
-        说:
-        - 这是一个 **问卷** 示例
+  大纲列表:
 
-    
-    - Survey:
-        type: radio
-        title: 第一题，单选题（有正确选项，无答案解析）
-        options:
-          - 第一项
-          - 第二项
-          - 第三项
-        answer:
-          - 第一项
-    - 问卷:
-        类型: 多选
-        标题: 第二题，多选题（有正确选项，有答案解析）
-        选项:
-          - 第一项
-          - 第二项
-          - 第三项
-        答案:
-          - 第一项
-          - 第二项
-          - 第三项
-        解析: |
-          这里是答案解析
-          
-    - 问卷:
-        类型: 单选
-        标题: 第三题，单选题（无正确选项，无答案解析）
-        选项:
-          - 第一项A
-          - 第二项B
-          - 第三项C
+    - 标题: 基本教程
+      等级: 1
+
+    - 标题: 1. 获取natapp免费隧道
+      等级: 2
+    - 标题: 2. natapp客户端下载
+      等级: 2
+    - 标题: 3. natapp隧道端口配置
+      等级: 2
+    - 标题: 4. 运行natapp
+      等级: 2
+  人物列表:
+    - 姓名: 吴枫
+      地址: https://res.pandateacher.com/QKNAE4A61668520897794.jpg
+  内容:   
  
-    - 问卷:
-        类型: 单选
-        标题: 第四题，单选题（无正确选项，有答案解析）
-        选项:
-          - 第一项A
-          - 第二项B
-          - 第三项C
-        解析: |
-          以上答案没有对错之分
-          
-    - Survey:
-        type: radio
-        title: 第五题，这是一个有答案有分数的题
-        scoring: start
-        scorebox: true
-        options:
-          - mark: A
-            content: 选项1
-            score: 3
-          - mark: B
-            content: 选项2 
-        answer:
-          - A
-        analysis: |
-          这是题目的解析
 
-    - 问卷:
-        类型: 多选
-        标题: 第六题，中文写法在来一遍
-        选项:
-          - 标记: A
-            内容: 选项1
-            分数: 3
-          - 标记: B
-            内容: 选项2 
-        答案: [A]
-        解析: |
-          这是题目的解析
-          
-    - 问卷:
-        类型: 多选
-        标题: 第七题，题目在这里进行分数结算
-        计分: 结束
-        选项:
-          - 选项1
-          - 选项2
+  - 云桌面上传:
+      云桌面id: dt-lMXiTwLf 
+      文件名: Streamlit代码包
+      链接: https://res.pandateacher.com/DC3GHRMA1671615253927.zip
+  - 发言:
+       谁: 吴枫
+       说:
+        - 这是你将要使用的代码文件，点击【上传至云桌面】，系统会自动帮助你解压至云桌面。
+        - 一定要等待它解压完成后，再使用VSCode打开文件夹。
+  - 图片:
+      地址: https://res.pandateacher.com/T5WLUM3K1670916000817.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 接下来根据左边提示，在右边云桌面实操吧。
 
-    - Utterance:
-        name: 毛毛
-        messages:
-          - 问卷结束!!!
+  - 大纲:
+      标题: 1. 获取natapp免费隧道
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+        - |
+         首先复制下方链接，粘贴在谷歌浏览器中，打开 natapp 官网。
+         ```python
+          https://natapp.cn/
+          ```
+        - 接下来注册账号，并登录。
+  - 图片:
+      地址: https://res.pandateacher.com/GLT18DV21671618947179.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 需要注意的是，因为**natapp的官方规定**，我们需要根据要求进行**实名认证**。
+        - 此部分操作会涉及到支付账号的绑定，但是不用担心，我们今天体验的是【免费隧道】，只要**不进行续费、购买**等操作，便不会从你的账户扣取任何费用。
+  - 图片:
+      地址: https://res.pandateacher.com/FZ32APAO1671618947352.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 认证完成后，点击左边栏的【购买隧道】获取免费隧道。
+  - 图片:
+      地址: https://res.pandateacher.com/ND1GKBCP1671620328085.png
+  - 大纲:
+      标题: 2. natapp客户端下载
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+        - 根据云桌面的系统类型，我们直接下载【Windows--64位】的客户端即可。
+  - 图片:
+        地址: https://res.pandateacher.com/ML9STR4A1671690287939.png
+        
+  - 发言:
+       谁: 吴枫
+       说:
+        - 下载后，找到文件进行解压。
+  - 图片:
+        地址: https://res.pandateacher.com/EKGMD9XG1671674817578.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 你会得到一个 natapp 的 exe 文件，它就是 **natapp** 的**客户端**。
+  - 图片:
+        地址: https://res.pandateacher.com/YNKE854R1671674817463.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 先不急着运行，我们需要首先创建一个 Streamlit 的网页内容，再对其进行【内网穿透】。
+        - 这之前，你需要安装 **Streamlit** 的模块。
+        - 根据下图所示打开终端。
+  - 图片:
+        地址: https://res.pandateacher.com/G3RTJOR31671694553002.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - |
+          在终端输入以下指令，按回车键运行。
+          ```python
+          pip install streamlit
+          ```
+  - 图片:
+      地址: https://res.pandateacher.com/54LO4M3S1671695038813.png
+
+  - 发言:
+        谁: 吴枫
+        说:
+        - 这里模块安装的时间大概在5~10分钟左右，请耐心等待。
+        - 模块安装好后，我们再打开 VSCode ，将【Streamlit代码包】文件夹拖进工作区。
+  - 图片: 
+      地址: https://res.pandateacher.com/4HODFKVY1671695120277.png
+  - 发言:
+        谁: 吴枫
+        说:
+        - 接着新建一个终端，运行这个 Python 文件。
+        - |
+          在终端输入如下代码。
+          ```python
+          streamlit run Hello.py 
+          ```
+  - 图片:
+      地址: https://res.pandateacher.com/DM53QTZO1671679410115.png
+  - 发言:
+        谁: 吴枫
+        说:
+        - 运行后，我们可以开始进行 natapp 的配置了。
+
+  - 大纲:
+      标题: 3. natapp隧道端口配置
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - 由于 Streamlit 默认开启的端口为8501，我们需要回到网页中对隧道进行配置。
+       - 在【我的隧道】--【配置】，修改【本地端口】号为**8501**。
+
+  - 图片:
+        地址: https://res.pandateacher.com/BB9WBGP11671682424764.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 配置完成后，会出现这样一个界面。
+  - 图片:
+        地址: https://res.pandateacher.com/8P99HGM71671682941594.jpg
+  - 发言:
+       谁: 吴枫
+       说:
+       - 你可以将它留存在后台，以便于稍后你可以在这里复制该隧道的 **authtoken** ，组成运行 natapp 时所**必需的代码**。
+  - 大纲:
+      标题: 4. 运行natapp
+      等级: 2
+  - 发言:
+       谁: 吴枫
+       说:
+       - 找到之前解压得到的 exe ，也就是 natapp 的客户端，双击运行它。
+  - 图片:
+        地址: https://res.pandateacher.com/CEDGXX3G1671681653172.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 运行后就能得到右边的命令窗口。
+       - 如果遇到系统拦截，我们可以参照下图**允许程序运行**。
+  - 图片:
+        地址: https://res.pandateacher.com/GEZQV5SR1671681652925.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - |
+         命令窗口打开后，将以下代码粘贴上去。
+         ```python
+          natapp -authtoken=
+          ```
+        - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
+        - 找到之前配置好的免费隧道，复制 authtoken 粘贴到这段代码后面。
+  - 图片:
+        地址: https://res.pandateacher.com/NEFLA66J1671682424427.png
+  - 发言:
+       谁: 吴枫
+       说:
+       - 如果忘了保存页面也不要紧，回到【我的隧道】也可以获取 authtoken 。
+  - 图片:
+      地址: https://res.pandateacher.com/ZOGY9QK41671683702647.png
+  - 发言:
+       谁: 吴枫
+       说:
+        - 粘贴上去后，按【Enter】键运行完整的代码。
+        - 运行后如下图所示。
+  - 图片:
+      地址: https://res.pandateacher.com/D3A7GCKQ1671692075981.png
+  - 发言:
+      谁: 吴枫
+      说:
+        - 复制网址粘贴到网页打开，就能看到要分享的内容了。
+  - 图片:
+      地址: https://res.pandateacher.com/2C4VJ2NG1671697627333.png
+  - 撒花: 
