@@ -220,7 +220,7 @@ $schema: Dialog
        说:
         - |
          命令窗口打开后，将以下代码粘贴上去。
-         ```
+         ```python
          natapp -authtoken=
           ```
         - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
