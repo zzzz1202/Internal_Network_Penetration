@@ -221,7 +221,7 @@ $schema: Dialog
         - |
          命令窗口打开后，将以下代码粘贴上去。
          ```
-         natapp -authtoken=粘贴在此处
+         natapp -authtoken=
           ```
         - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
         - 找到之前**配置好**的免费隧道，复制 authtoken 粘贴到这段代码后面。
