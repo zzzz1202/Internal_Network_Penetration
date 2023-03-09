@@ -172,8 +172,13 @@ $schema: Dialog
       - 发言:
            谁: 吴枫
            说:
-            - 运行后，我们可以开始进行 natapp 的配置了。
-
+            - 如果你是第一次使用 Streamlit ，在运行后会采集你的邮箱。
+      - 图片:
+          地址: https://res.pandateacher.com/Q188RA951678354565622.png
+      - 发言:
+           谁: 吴枫
+           说:
+            - 
   - 大纲:
       标题: 3. natapp隧道端口配置
       等级: 2
