@@ -185,8 +185,8 @@ $schema: Dialog
         - |
          命令窗口打开后，将以下代码粘贴上去。
          ```python
-          natapp -authtoken=
-          ```
+         natapp -authtoken=
+         ```
         - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
         - 找到之前配置好的免费隧道，复制 authtoken 粘贴到这段代码后面。
   - 图片:
