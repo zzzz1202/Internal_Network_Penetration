@@ -114,7 +114,7 @@ $schema: Dialog
          在终端输入以下指令，按回车键运行。
          ```python
          pip install streamlit -i https://pypi.tuna.tsinghua.edu.cn/simple
-         ```        
+         ```
         - 模块安装好后，我们再打开 VSCode ，将【Streamlit代码包】文件夹拖进工作区。
 
   - 图片: 
