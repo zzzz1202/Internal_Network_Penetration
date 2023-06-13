@@ -229,6 +229,9 @@ $schema: Dialog
          ```python
          natapp -authtoken=
          ```
+  - 发言:
+       谁: 吴枫
+       说:
        - 先别运行，代码还差了很重要的部分——隧道的 authtoken 。
        - 找到之前**配置好**的免费隧道，复制 authtoken 粘贴到这段代码后面。
        名词解释:
